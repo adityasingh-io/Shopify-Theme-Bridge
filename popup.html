@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta
+            http-equiv="Content-Security-Policy"
+            content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline';"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shopify Theme Bridge</title>
+    <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+<div id="nonShopifyError" class="non-shopify-error hidden">
+    <div class="error-icon">🚫</div>
+    <h2>Oops! Not a Shopify Store</h2>
+    <p>This extension only works on Shopify stores. Navigate to a Shopify store to generate preview links! ✨</p>
+</div>
+
+<div id="shopifyContent" class="shopify-content">
+    <header class="popup-header">
+        <img
+                src="icons/logo-48.png"
+                alt="Shopify Theme Bridge Logo"
+                class="logo"
+                width="24"
+                height="24"
+        />
+        <h1 class="title">Theme Bridge ✨</h1>
+    </header>
+
+    <main class="popup-content">
+        <div class="info-cards">
+            <div class="info-card">
+                <div class="card-icon theme-icon"></div>
+                <div class="card-content">
+                    <div class="card-label">Current Theme</div>
+                    <div id="themeName" class="card-value">Loading...</div>
+                </div>
+            </div>
+            
+            <div class="info-card">
+                <div class="card-icon page-icon"></div>
+                <div class="card-content">
+                    <div class="card-label">Page Type</div>
+                    <div id="pageInfo" class="card-value">Detecting...</div>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon store-icon"></div>
+                <div class="card-content">
+                    <div class="card-label">Store</div>
+                    <div id="storeName" class="card-value">Loading...</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="url-section">
+            <label for="currentUrl" class="label">Current URL</label>
+            <input
+                    id="currentUrl"
+                    type="text"
+                    readonly
+                    class="input-text readonly"
+                    placeholder="Loading…"
+            />
+        </div>
+
+        <div class="theme-section">
+            <label for="themeId" class="label">Theme ID</label>
+            <input
+                    id="themeId"
+                    type="text"
+                    class="input-text"
+                    placeholder="Waiting for auto-fill…"
+            />
+        </div>
+
+        <div id="messageArea" class="message-area"></div>
+
+        <div id="buttonsArea" class="buttons-area hidden">
+            <button id="copyHomePreviewBtn" class="btn-primary hidden">
+                <span class="btn-icon">⌂</span>
+                Copy Preview Link
+            </button>
+            <button id="copyHomeBtn" class="btn-secondary hidden">
+                <span class="btn-icon">⌂</span>
+                Copy Home Preview
+            </button>
+            <button id="copyCurrentBtn" class="btn-secondary hidden">
+                <span class="btn-icon">◎</span>
+                Copy Current Preview
+            </button>
+        </div>
+    </main>
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>
