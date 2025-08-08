@@ -8,7 +8,7 @@
 
 **One-click Shopify theme preview link generator for developers, agencies, and store owners**
 
-[Install Extension](#installation) • [Features](#features) • [Usage](#usage) • [Development](#development)
+[📥 Install Extension](https://chromewebstore.google.com/detail/shopify-theme-bridge/mcmkpmmolahckjkecnkgohaihofodnkh?pli=1)
 
 </div>
 
@@ -69,7 +69,7 @@ Transform your Shopify theme development workflow with **one-click preview link 
 ## 📖 Usage
 
 ### 1. **Installation**
-- Install from Chrome Web Store
+- [📥 Install from Chrome Web Store](https://chromewebstore.google.com/detail/shopify-theme-bridge/mcmkpmmolahckjkecnkgohaihofodnkh?pli=1)
 - No setup required - works immediately
 
 ### 2. **Basic Workflow**
@@ -152,16 +152,6 @@ shopify-theme-bridge/
 - Rich debugging information in console
 - Robust error handling and fallbacks
 - Extensible architecture for future features
-
----
-
-## 🚀 Roadmap
-
-- [ ] Theme comparison mode
-- [ ] Bulk link generation
-- [ ] Team collaboration features
-- [ ] Mobile responsive testing links
-- [ ] Integration with development workflows
 
 ---
 
